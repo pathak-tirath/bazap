@@ -1,6 +1,7 @@
 import arcjet, { detectBot, shield, tokenBucket } from "@arcjet/node";
+import { Environment } from "../enums/enum.ts";
 
-const isProduction = process.env.NODE_ENV === 'development'
+const isProduction = process.env.NODE_ENV === Environment.PRODUCTION;
 export const aj = arcjet({
   key: process.env.ARCJET_KEY!,
   rules: [

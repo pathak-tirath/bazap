@@ -1,8 +1,12 @@
 import express from 'express';
-import { getAllProducts } from '../controllers/productController.ts';
+import { createProduct, deleteProduct, getAllProducts, getProduct, updateProduct } from '../controllers/productController.ts';
 
 const router = express.Router();
 
 router.get("/", getAllProducts);
+router.get("/:id", getProduct);
+router.post("/", createProduct);
+router.patch("/:id", updateProduct);
+router.delete("/:id", deleteProduct);
 
 export default router
