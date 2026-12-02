@@ -1,7 +1,7 @@
 import arcjet, { detectBot, shield, tokenBucket } from "@arcjet/node";
 import { Environment } from "../enums/enum.ts";
 
-const isProduction = process.env.NODE_ENV === Environment.PRODUCTION;
+const isProduction = process.env.NODE_ENV === Environment.PRODUCTION
 export const aj = arcjet({
   key: process.env.ARCJET_KEY!,
   rules: [
@@ -12,9 +12,9 @@ export const aj = arcjet({
     }),
     tokenBucket({
       mode: isProduction ? "LIVE" : "DRY_RUN",
-      refillRate: 1,
-      interval: 1,
-      capacity: 1,
+      refillRate: 50,
+      interval: 30,
+      capacity: 100,
     }),
   ],
 });

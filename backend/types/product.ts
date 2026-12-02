@@ -1,7 +1,7 @@
 import { Request } from "express";
 
 interface Product {
-    product_id: number;
+    product_id: string;
     title: string;
     description?: string;
     image_uri?: string;

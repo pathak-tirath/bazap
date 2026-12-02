@@ -1,7 +1,7 @@
 import { pool } from "../database/db.ts";
 export const initDB = async () => {
   await pool.query(`CREATE TABLE IF NOT EXISTS products (
-    product_id SERIAL PRIMARY KEY,
+    product_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     title VARCHAR(255) NOT NULL,
     description TEXT,
     image_uri VARCHAR(255),
