@@ -168,3 +168,74 @@
 {"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-02T13:57:30.054Z"}
 {"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-02T13:58:15.473Z"}
 {"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-02T13:58:49.680Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T07:54:54.845Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T07:55:00.308Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T07:56:29.358Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T07:59:14.939Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T08:09:49.964Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T08:13:21.593Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T08:14:08.302Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T08:25:45.990Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T08:34:54.270Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T08:35:14.023Z"}
+{"errorMessage":"column \"image_url\" of relation \"products\" does not exist","errorName":"error","level":"error","message":"Request failed","method":"PATCH","path":"/api/v1/c7d7509d-f83e-410a-b7bf-b3cc85046019","service":"product-store-backend","stack":"error: column \"image_url\" of relation \"products\" does not exist\n    at D:\\Personal\\product-store\\backend\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async updateProduct (D:\\Personal\\product-store\\backend\\controllers\\productController.ts:46:17)","timestamp":"2026-12-03T08:35:26.734Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T08:35:55.489Z"}
+{"errorMessage":"null value in column \"price\" of relation \"products\" violates not-null constraint","errorName":"error","level":"error","message":"Request failed","method":"PATCH","path":"/api/v1/c7d7509d-f83e-410a-b7bf-b3cc85046019","service":"product-store-backend","stack":"error: null value in column \"price\" of relation \"products\" violates not-null constraint\n    at D:\\Personal\\product-store\\backend\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async updateProduct (D:\\Personal\\product-store\\backend\\controllers\\productController.ts:46:17)","timestamp":"2026-12-03T08:36:00.112Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T08:37:36.251Z"}
+{"errorMessage":"null value in column \"price\" of relation \"products\" violates not-null constraint","errorName":"error","level":"error","message":"Request failed","method":"PATCH","path":"/api/v1/c7d7509d-f83e-410a-b7bf-b3cc85046019","service":"product-store-backend","stack":"error: null value in column \"price\" of relation \"products\" violates not-null constraint\n    at D:\\Personal\\product-store\\backend\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async updateProduct (D:\\Personal\\product-store\\backend\\controllers\\productController.ts:46:17)","timestamp":"2026-12-03T08:37:37.421Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T08:42:18.478Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T08:42:32.215Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T08:55:50.036Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T09:50:10.652Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T09:50:57.649Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T09:51:54.302Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T09:51:58.278Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T09:52:02.141Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T09:58:35.136Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T09:58:57.895Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T09:59:35.229Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T10:02:13.290Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T10:05:13.297Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T10:05:17.486Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T10:18:11.615Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T10:18:19.818Z"}
+{"level":"info","message":"price->>>>>","service":"product-store-backend","timestamp":"2026-12-03T10:18:52.860Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T10:19:07.078Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T10:19:16.119Z"}
+{"created_at":"2026-12-02T13:28:47.226Z","description":"A budget-friendly navy blue polyester backpack designed for daily essentials.","image_uri":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6oAq1Zs0cUR2EyQQo5JHpKEhHMSIukTIW2tz3IJf2Ew&s=10","level":"info","message":"price->>>>>","price":"1500.00","product_id":"c7d7509d-f83e-410a-b7bf-b3cc85046019","service":"product-store-backend","timestamp":"2026-12-03T10:19:17.831Z","title":"Skybags Blue","updated_at":"2026-12-02T13:28:47.226Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T10:19:33.695Z"}
+{"level":"info","message":"price->>>>>","service":"product-store-backend","timestamp":"2026-12-03T10:19:34.823Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T10:19:55.397Z"}
+{"created_at":"2026-12-02T13:28:47.226Z","description":"A budget-friendly navy blue polyester backpack designed for daily essentials.","image_uri":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6oAq1Zs0cUR2EyQQo5JHpKEhHMSIukTIW2tz3IJf2Ew&s=10","level":"info","message":"price->>>>>","price":"1500.00","product_id":"c7d7509d-f83e-410a-b7bf-b3cc85046019","service":"product-store-backend","timestamp":"2026-12-03T10:19:56.278Z","title":"Skybags Blue","updated_at":"2026-12-02T13:28:47.226Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T10:20:12.143Z"}
+{"level":"info","message":"price->>>>>","service":"product-store-backend","timestamp":"2026-12-03T10:20:17.116Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T10:20:30.284Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T10:20:46.567Z"}
+{"level":"info","message":"1500.00","service":"product-store-backend","timestamp":"2026-12-03T10:20:47.722Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T10:21:00.784Z"}
+{"level":"info","message":"string","service":"product-store-backend","timestamp":"2026-12-03T10:21:01.797Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T10:21:10.785Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T10:35:40.302Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T10:36:06.001Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T10:46:58.459Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T10:47:05.790Z"}
+{"level":"info","message":"string","service":"product-store-backend","timestamp":"2026-12-03T10:47:09.526Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T10:47:24.729Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T11:07:19.968Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T11:07:25.796Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T11:07:37.020Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T11:10:09.418Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T11:12:02.640Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T11:12:23.910Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T11:14:25.373Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T11:14:39.772Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T11:15:10.303Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T11:15:41.091Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T11:15:51.390Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T11:16:03.097Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T11:42:13.831Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T11:43:18.370Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T11:46:24.131Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T11:56:49.868Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T11:59:15.608Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-03T12:00:13.631Z"}

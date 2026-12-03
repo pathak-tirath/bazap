@@ -1,9 +1,15 @@
-import express from 'express';
-import {z} from 'zod'
-import { createProduct, deleteProduct, getAllProducts, getProduct, updateProduct } from '../controllers/productController.ts';
-import { validateData } from '../middlewares/validation.ts';
-import { productSchema } from '../schemas/productSchema.ts';
-import { productParamsSchema } from '../schemas/productParamsSchema.ts';
+import express from "express";
+import { z } from "zod";
+import {
+  createProduct,
+  deleteProduct,
+  getAllProducts,
+  getProduct,
+  updateProduct,
+} from "../controllers/productController.ts";
+import { validateData } from "../middlewares/validation.ts";
+import { patchProductSchema, productSchema } from "../schemas/productSchema.ts";
+import { productParamsSchema } from "../schemas/productParamsSchema.ts";
 
 const router = express.Router();
 
@@ -21,9 +27,11 @@ router.post(
 );
 router.patch(
   "/:id",
-  validateData(z.object({ body: productSchema })),
+  validateData(
+    z.object({ params: productParamsSchema, body: patchProductSchema }),
+  ),
   updateProduct,
 );
 router.delete("/:id", deleteProduct);
 
-export default router
+export default router;
