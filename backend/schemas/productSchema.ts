@@ -1,4 +1,5 @@
-import {z} from 'zod'
+import { z } from "zod";
+import { productParamsSchema } from "./productParamsSchema.ts";
 
 export const productSchema = z.object({
   title: z.string().min(3, "Title must be at least 3 characters"),
@@ -15,3 +16,16 @@ export const patchProductSchema = productSchema
   .refine((body) => Object.keys(body).length > 0, {
     message: "Provide at least one product field to update",
   });
+
+export const getProductRequestSchema = z.object({
+  params: productParamsSchema,
+});
+
+export const createProductRequestSchema = z.object({
+  body: productSchema,
+});
+
+export const updateProductRequestSchema = z.object({
+  params: productParamsSchema,
+  body: patchProductSchema,
+});

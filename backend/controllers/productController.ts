@@ -1,19 +1,30 @@
 import type { Request, Response } from "express";
 import { pool } from "../database/db.ts";
-import type { ProductRequest, ProductRow, UpdateProductRequest } from "../types/product.ts";
+import type { ValidatedResponse } from "../middlewares/validation.ts";
+import type {
+  createProductRequestSchema,
+  getProductRequestSchema,
+  updateProductRequestSchema,
+} from "../schemas/productSchema.ts";
+import type { ProductRow } from "../types/product.ts";
 import { toProduct } from "../utils/price.ts";
 
 export const getAllProducts = async (req: Request, res: Response) => {
   const result = await pool.query(
     `SELECT * FROM products ORDER BY created_at DESC`,
   );
+
+  if (!result) {
+    return res.status(404).json({ message: "Product not found" });
+  }
+  
   res.json({ message: result.rows.map((row) => toProduct(row)) });
 };
 export const getProduct = async (
-  req: Request<{ id: string }>,
-  res: Response,
+  _req: Request,
+  res: ValidatedResponse<typeof getProductRequestSchema>,
 ) => {
-  const productId = req.params.id;
+  const { id: productId } = res.locals.validateData.params;
   const result = await pool.query<ProductRow>(
     `SELECT *  FROM products WHERE product_id = $1 `,
     [productId],
@@ -32,21 +43,32 @@ export const getProduct = async (
     product,
   });
 };
-export const createProduct = async (req: ProductRequest, res: Response) => {
-  const { title, description, image_uri, price } = req.body;
+export const createProduct = async (
+  _req: Request,
+  res: ValidatedResponse<typeof createProductRequestSchema>,
+) => {
+  const { title, description, image_uri, price } = res.locals.validateData.body;
   const result = await pool.query<ProductRow>(
     "INSERT INTO products (title, description, image_uri, price) VALUES ($1, $2, $3, $4) RETURNING *",
     [title, description, image_uri, price],
   );
+
+  if (!result) {
+    return res.status(404).json({ message: "Product not found" });
+  }
 
   return res.status(201).json({
     message: "Product has been created successfully",
     product: toProduct(result?.rows[0]),
   });
 };
-export const updateProduct = async (req: UpdateProductRequest, res: Response) => {
-  const productId = req.params.id;
-  const { title, description, image_uri, price } = req.body;
+export const updateProduct = async (
+  _req: Request,
+  res: ValidatedResponse<typeof updateProductRequestSchema>,
+) => {
+  const { params, body } = res.locals.validateData;
+  const productId = params.id;
+  const { title, description, image_uri, price } = body;
 
   const result = await pool.query<ProductRow>(
     `UPDATE products
@@ -56,12 +78,21 @@ export const updateProduct = async (req: UpdateProductRequest, res: Response) =>
     [title, description, image_uri, price, productId],
   );
 
+  if (!result) {
+    return res.status(404).json({ message: "Product not found" });
+  }
   return res.status(200).json({
     message: "Product has been updated successfully",
     product: toProduct(result.rows[0]),
   });
 };
-export const deleteProduct = async (
-  req: Request<{ id: string }>,
-  res: Response,
-) => {};
+export const deleteProduct = async (_req: Request<{ id: string }>, res: Response) => {
+  const { params } = res.locals.validateData;
+  const productId = params.id;
+
+  await pool.query("DELETE FROM products WHERE id = $1", [productId]);
+
+  return res.status(204).json({
+    message: "Product has been deleted successfully",
+  });
+};

@@ -1,28 +1,30 @@
-import {Request,Response, NextFunction} from 'express'
-import {z,ZodError} from 'zod'
+import type { NextFunction, Request, Response } from "express";
+import type { z } from "zod";
 
-export const validateData = (schema: z.ZodObject<any,any>) => {
-    return ((req:Request, res:Response, next:NextFunction) => {
-       let parsedData; 
-        try {
-            parsedData = schema.parse({
-              body: req.body,
-              params: req.params,
-              query: req.query,
-            });
-            res.locals.validateData = parsedData;
-            next()
-        } catch (error) {
-            if(error instanceof ZodError){
-                return res.status(400).json({
-                    status:"fail",
-                    errors: error.issues.map((issue) => ({
-                        field: issue.path.join("."),
-                        message:issue.message
-                    }))
-                })
-            }
-            next(error);
-        }
-    })
-}
+export type ValidatedResponse<Schema extends z.ZodType> = Response<
+  unknown,
+  { validateData: z.output<Schema> }
+>;
+
+export const validateData = <Schema extends z.ZodType>(schema: Schema) => {
+  return (req: Request, res: ValidatedResponse<Schema>, next: NextFunction) => {
+    const result = schema.safeParse({
+      body: req.body,
+      params: req.params,
+      query: req.query,
+    });
+
+    if (!result.success) {
+      return res.status(400).json({
+        status: "fail",
+        errors: result.error.issues.map((issue) => ({
+          field: issue.path.join("."),
+          message: issue.message,
+        })),
+      });
+    }
+
+    res.locals.validateData = result.data;
+    next();
+  };
+};
