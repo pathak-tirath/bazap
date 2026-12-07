@@ -3,6 +3,7 @@ import { pool } from "../database/db.ts";
 import type { ValidatedResponse } from "../middlewares/validation.ts";
 import type {
   createProductRequestSchema,
+  deleteProductRequestSchema,
   getProductRequestSchema,
   updateProductRequestSchema,
 } from "../schemas/productSchema.ts";
@@ -86,11 +87,23 @@ export const updateProduct = async (
     product: toProduct(result.rows[0]),
   });
 };
-export const deleteProduct = async (_req: Request<{ id: string }>, res: Response) => {
+export const deleteProduct = async (
+  _req: Request<{ id: string }>,
+  res: ValidatedResponse<typeof deleteProductRequestSchema>,
+) => {
   const { params } = res.locals.validateData;
   const productId = params.id;
 
-  await pool.query("DELETE FROM products WHERE id = $1", [productId]);
+  const productDeleted = await pool.query(
+    "DELETE FROM products WHERE id = $1",
+    [productId],
+  );
+
+  if (!productDeleted) {
+    return res.status(404).json({
+      message: "Product is not found",
+    });
+  }
 
   return res.status(204).json({
     message: "Product has been deleted successfully",

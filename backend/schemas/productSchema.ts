@@ -29,3 +29,7 @@ export const updateProductRequestSchema = z.object({
   params: productParamsSchema,
   body: patchProductSchema,
 });
+
+export const deleteProductRequestSchema = z.object({
+  params: productParamsSchema,
+});
