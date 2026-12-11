@@ -255,3 +255,12 @@
 {"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-07T10:06:53.431Z"}
 {"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-07T10:06:57.329Z"}
 {"errorMessage":"column \"id\" does not exist","errorName":"error","level":"error","message":"Request failed","method":"DELETE","path":"/api/v1/60eb9808-0f1f-4d46-89b6-beb0feb7d31e","service":"product-store-backend","stack":"error: column \"id\" does not exist\n    at D:\\Personal\\product-store\\backend\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async deleteProduct (D:\\Personal\\product-store\\backend\\controllers\\productController.ts:97:26)","timestamp":"2026-12-07T10:07:14.096Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-11T05:52:01.653Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-11T06:15:38.146Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-11T06:52:36.290Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-11T06:52:42.210Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-11T06:58:22.780Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-11T06:58:59.371Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-11T06:59:04.713Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-11T07:04:44.824Z"}
+{"level":"info","message":"Server is listening on PORT:- 5050","service":"product-store-backend","timestamp":"2026-12-11T07:20:25.648Z"}
