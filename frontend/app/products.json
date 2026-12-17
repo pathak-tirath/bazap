@@ -1,0 +1,74 @@
+[
+  {
+    "product_id": "studio-wireless-headphones",
+    "title": "Studio Wireless Headphones",
+    "category": "Electronics",
+    "description": "Settle into your favorite playlist with cushioned over-ear cups, an adjustable headband and a clean, understated finish.",
+    "image_uri": "/bazap/headphones.webp",
+    "price": 3499,
+    "originalPrice": 4499,
+    "rating": 4.8,
+    "reviews": 124,
+    "badge": "BESTSELLER",
+    "color": "#e8e8e9"
+  },
+  {
+    "product_id": "everyday-ceramic-mug",
+    "title": "Everyday Ceramic Mug",
+    "category": "Home & Living",
+    "description": "A softly glazed ceramic mug with a generous handle, made for slow mornings and afternoon refills.",
+    "image_uri": "/bazap/mug.webp",
+    "price": 699,
+    "rating": 4.7,
+    "reviews": 86,
+    "color": "#eee4d7"
+  },
+  {
+    "product_id": "weekender-sneakers",
+    "title": "Weekender Sneakers",
+    "category": "Fashion",
+    "description": "A low-profile everyday sneaker with a cushioned sole and a neutral palette that's easy to wear.",
+    "image_uri": "/bazap/sneakers.webp",
+    "price": 2499,
+    "originalPrice": 2999,
+    "rating": 4.9,
+    "reviews": 98,
+    "badge": "NEW",
+    "color": "#eae3ee"
+  },
+  {
+    "product_id": "trail-canvas-backpack",
+    "title": "Trail Canvas Backpack",
+    "category": "Outdoors",
+    "description": "A structured olive canvas daypack with adjustable straps and room for your commute or a day outside.",
+    "image_uri": "/bazap/backpack.webp",
+    "price": 1899,
+    "rating": 4.8,
+    "reviews": 113,
+    "color": "#dfe7d8"
+  },
+  {
+    "product_id": "field-insulated-bottle",
+    "title": "Field Insulated Bottle",
+    "category": "Outdoors",
+    "description": "A matte insulated bottle in pale lime with a screw-top lid for your desk, daypack or gym bag.",
+    "image_uri": "/bazap/bottle.webp",
+    "price": 999,
+    "originalPrice": 1299,
+    "rating": 4.6,
+    "reviews": 72,
+    "color": "#f0ecd7"
+  },
+  {
+    "product_id": "dune-table-lamp",
+    "title": "Dune Table Lamp",
+    "category": "Home & Living",
+    "description": "A compact mushroom-shaped lamp with a cream finish and a soft glow for a bedside table or reading corner.",
+    "image_uri": "/bazap/lamp.webp",
+    "price": 2299,
+    "rating": 4.7,
+    "reviews": 49,
+    "badge": "NEW",
+    "color": "#f1ded4"
+  }
+]
