@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Header } from "./header";
 import "./globals.css";
+import { Provider } from "./query-provider";
 
 export const metadata: Metadata = {
   title: { default: "Bazap | Good finds for every day", template: "%s | Bazap" },
@@ -16,7 +17,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           Skip to content
         </a>
         <Header />
-        {children}
+        <Provider>{children}</Provider>
         <footer className="site-footer">
           <div className="container footer-inner">
             <Link href="/" className="wordmark" aria-label="Bazap home">
